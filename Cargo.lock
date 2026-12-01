@@ -4957,6 +4957,8 @@ dependencies = [
  "time",
  "tokio",
  "tokio-rustls",
+ "utopia-client",
+ "utopia-dns",
  "webpki-roots",
 ]
 
